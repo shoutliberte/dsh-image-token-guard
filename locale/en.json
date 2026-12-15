@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Image token guard",
+    "description": "Escapes the reserved DeepSeek V4.1 image placeholder token before user messages and tool results enter the session log, for routes whose server rejects the literal spelling. Stored transcript text shows <|deepseek_image|> instead."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "dsh-image-token-guard",
+  "version": "1.0.0",
+  "description": "Escape the reserved DeepSeek V4.1 image placeholder token before it enters the DSH session log",
+  "license": "MIT",
+  "author": "shoutliberte",
+  "type": "module",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shoutliberte/dsh-image-token-guard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shoutliberte/dsh-image-token-guard/issues"
+  },
+  "homepage": "https://github.com/shoutliberte/dsh-image-token-guard#readme",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "deepseek-v4.1",
+    "qwen"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "escape.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  }
+}
